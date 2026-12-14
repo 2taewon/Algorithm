@@ -1,0 +1,4 @@
+-- 코드를 작성해주세요
+select count(FISH_TYPE) AS FISH_COUNT
+from FISH_INFO
+WHERE FISH_TYPE IN (select FISH_TYPE from FISH_NAME_INFO where FISH_NAME IN('BASS', 'SNAPPER'))
